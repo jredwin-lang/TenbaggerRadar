@@ -1,5 +1,10 @@
 [
   {
+    "path": "ranking-history/2027-01-01T02-14-41-578Z.json",
+    "retrievedAt": "2027-01-01T02:14:41.578Z",
+    "label": "2027. 1. 1. 오전 11:14:41 KST 수집"
+  },
+  {
     "path": "ranking-history/2026-12-31T20-17-34-251Z.json",
     "retrievedAt": "2026-12-31T20:17:34.251Z",
     "label": "2027. 1. 1. 오전 5:17:34 KST 수집"
